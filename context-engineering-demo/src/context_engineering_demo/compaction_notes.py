@@ -60,7 +60,17 @@ class ConversationCompactor:
         return sum(msg.tokens for msg in self.messages)
 
     def needs_compaction(self, threshold: float = 0.8) -> bool:
-        """Check if compaction is needed."""
+        """
+        Check if compaction is needed based on the current token usage.
+
+        Args:
+            threshold (float): Proportion of max_tokens at which compaction is triggered.
+                Should be between 0.0 and 1.0. For example, a threshold of 0.8 means
+                compaction will be triggered when total tokens exceed 80% of max_tokens.
+
+        Returns:
+            bool: True if compaction is needed, False otherwise.
+        """
         return self.get_total_tokens() > (self.max_tokens * threshold)
 
     def compact_conversation(
