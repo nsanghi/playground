@@ -1,0 +1,21 @@
+[project]
+name = "context-engineering-demo"
+version = "0.1.0"
+description = "Demonstrates effective context management techniques for AI agents based on Anthropic's engineering blog"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "Demo Project" }
+]
+keywords = ["ai", "agents", "context-engineering", "llm", "anthropic"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+"Blog Post" = "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
