@@ -1,0 +1,6 @@
+node_modules/
+dist/
+workspace/*.csv
+workspace/*.json
+*.log
+.DS_Store
